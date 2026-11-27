@@ -1,9 +1,9 @@
 
 
-<img src="https://www.gustaveroussy.fr/themes/custom/igr/logo.svg" alt="logo GR" width="200px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Inserm.svg" alt="logo INSERM" width="200px">
-<img src="https://www.ligue-cancer.net/themes/lncc/logo_LNCC.png" alt="logo LCC" width="200px">
-<img src="https://hal.archives-ouvertes.fr/UNIV-PARIS-SACLAY/public/logo_UP_saclay_final.png" alt="logo UPSC" width="200px">
+<img src="https://www.gustaveroussy.fr/themes/custom/igr/logo.svg" alt="logo GR" width="150px">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Inserm.svg" alt="logo INSERM" width="150px">
+<img src="https://www.ligue-cancer.net/themes/lncc/logo_LNCC.png" alt="logo LCC" width="150px">
+<img src="https://hal.archives-ouvertes.fr/UNIV-PARIS-SACLAY/public/logo_UP_saclay_final.png" alt="logo UPSC" width="150px">
 
 <nav class="navbar">
     <ul class="nav-list">
