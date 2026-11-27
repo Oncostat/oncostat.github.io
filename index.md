@@ -38,7 +38,6 @@ Oncostat is a research team of the Centre for Epidemiology and Population Health
 
 -   Description tool to build tables and reports, package `crosstable` [![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/crosstable)](https://cran.r-project.org/package=crosstable) [[code](https://github.com/Oncostat/crosstable)]
 
--   R interface for NIH's joinpoint regression software ([link](https://surveillance.cancer.gov/joinpoint/callable/)) to build tables and reports, package `nih.joinpoint` [![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/nih.joinpoint)](https://cran.r-project.org/package=crosstable) [[code](https://github.com/Oncostat/nih.joinpoint)]
 
 ### R or Python code: 
  - Machine learning models for individualized treatment benefit on time-to-event outcomes in randomized trials. [[code](https://github.com/Oncostat/TBSurv-ML)]
