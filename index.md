@@ -1,9 +1,9 @@
 
 
 <img src="https://www.gustaveroussy.fr/themes/custom/igr/logo.svg" alt="logo GR" width="150px">
+<img src="https://www.universite-paris-saclay.fr/sites/default/files/media/2019-12/logo-ups.svg" alt="logo UPS" width="150px">
 <img src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Inserm.svg" alt="logo INSERM" width="150px">
 <img src="https://www.ligue-cancer.net/themes/lncc/logo_LNCC.png" alt="logo LCC" width="150px">
-<img src="https://www.universite-paris-saclay.fr/sites/default/files/media/2019-12/logo-ups.svg" alt="logo UPSC" width="150px">
 
 <nav class="navbar">
     <ul class="nav-list">
@@ -55,8 +55,6 @@ Oncostat is a research team of the Centre for Epidemiology and Population Health
 [[DOI](https://doi.org/10.1371/journal.pcbi.1010921)].
  
 -   CustOmics: A versatile deep-learning based strategy for multi-omics integration [[code](https://github.com/Oncostat/CustOmics)]
-
-https://doi.org/10.1371/journal.pcbi.1013012
 
     *Described in*: Benkirane H, Pradat Y, Michiels S, Cournède P-H (2023) CustOmics: A versatile deep-learning based strategy for multi-omics integration. PLoS Comput Biol 19(3): e1010921. [[DOI](https://doi.org/10.1371/journal.pcbi.1010921)].
 
