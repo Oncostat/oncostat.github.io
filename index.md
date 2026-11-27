@@ -17,8 +17,8 @@ Oncostat is a research team of the Centre for Epidemiology and Population Health
 ## Teaching
 
 -   Book: Textbook of Clinical Trials in Oncology: A Statistical Perspective, 2019, CRC Press, edited by Susan Halabi & Stefan Michiels [[link](https://www.routledge.com/Textbook-of-Clinical-Trials-in-Oncology-A-Statistical-Perspective/Halabi-Michiels/p/book/9781138083776) and [supplemental material](https://www.routledge.com/downloads/K34556/stat%20code%20book%20halabi%20michiels.zip)]
--   [R Notebooks](https://github.com/Oncostat/R_notebooks)
--   INSERM workshop 2017: predictionPenalized [[link](https://github.com/Oncostat/predictionPenalized)]
+
+
 
 ## Software
 
