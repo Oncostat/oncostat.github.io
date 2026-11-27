@@ -3,7 +3,7 @@
 <img src="https://www.gustaveroussy.fr/themes/custom/igr/logo.svg" alt="logo GR" width="150px">
 <img src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Inserm.svg" alt="logo INSERM" width="150px">
 <img src="https://www.ligue-cancer.net/themes/lncc/logo_LNCC.png" alt="logo LCC" width="150px">
-<img src="https://hal.archives-ouvertes.fr/UNIV-PARIS-SACLAY/public/logo_UP_saclay_final.png" alt="logo UPSC" width="150px">
+<img src="https://www.universite-paris-saclay.fr/sites/default/files/media/2019-12/logo-ups.svg" alt="logo UPSC" width="150px">
 
 <nav class="navbar">
     <ul class="nav-list">
@@ -40,19 +40,19 @@ Oncostat is a research team of the Centre for Epidemiology and Population Health
 
 -   R interface for NIH's joinpoint regression software ([link](https://surveillance.cancer.gov/joinpoint/callable/)) to build tables and reports, package `nih.joinpoint` [![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/nih.joinpoint)](https://cran.r-project.org/package=crosstable) [[code](https://github.com/Oncostat/nih.joinpoint)]
 
-### R code or Python code: 
+### R or Python code: 
  - Machine learning models for individualized treatment benefit on time-to-event outcomes in randomized trials. [[code](https://github.com/Oncostat/TBSurv-ML)]
 
- *Described in*:  Roblin E, Cournède PH, Michiels S. Evaluation of machine-learning models to measure individualized treatment effects from randomized clinical trial data with time-to-event outcomes Cancer Informatics, 2026 [[DOI]([https://doi.org/10.1177/11769351261491717)].
+ *Described in*:  Roblin E, Cournède PH, Michiels S. Evaluation of machine-learning models to measure individualized treatment effects from randomized clinical trial data with time-to-event outcomes Cancer Informatics, 2026 [[DOI](https://doi.org/10.1177/11769351261491717)].
 
 - Bayesian generalized method of moments applied to pseudo-observations in survival analysis.  [[code](https://github.com/Oncostat/pseudo_gmm)]
 
-*Described in*:  Orsini L, Brard C, Lesaffre E, Yin G, Dejardin D, Le Teuff G. Bayesian generalized method of moments applied to pseudo-observations in survival analysis. Lifetime Data Anal. 2025 Oct;31(4):970-993.  [[DOI]([https://link.springer.com/article/10.1007/s10985-025-09670-1)].
+*Described in*:  Orsini L, Brard C, Lesaffre E, Yin G, Dejardin D, Le Teuff G. Bayesian generalized method of moments applied to pseudo-observations in survival analysis. Lifetime Data Anal. 2025 Oct;31(4):970-993.  [[DOI](https://link.springer.com/article/10.1007/s10985-025-09670-1)].
 
 - Multimodal CustOmics: A Unified and Interpretable Multi-Task Deep Learning Framework for Multimodal Integrative Data Analysis in Oncology [[code](https://github.com/Oncostat/Multimodal-CustOmics)]
 
  *Described in*:  Benkirane H, Vakalopoulou M, Planchard D, Adam J, Olaussen K, Michiels S, Cournède PH. Multimodal CustOmics: A unified and interpretable multi-task deep learning framework for multimodal integrative data analysis in oncology. PLoS Comput Biol. 2025 Jun 17;21(6):e1013012.
-[[DOI]([https://doi.org/10.1371/journal.pcbi.1010921)].
+[[DOI](https://doi.org/10.1371/journal.pcbi.1010921)].
  
 -   CustOmics: A versatile deep-learning based strategy for multi-omics integration [[code](https://github.com/Oncostat/CustOmics)]
 
