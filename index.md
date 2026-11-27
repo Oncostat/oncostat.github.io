@@ -45,7 +45,9 @@ Oncostat is a research team of the Centre for Epidemiology and Population Health
 
  *Described in*:  Roblin E, Cournède PH, Michiels S. Evaluation of machine-learning models to measure individualized treatment effects from randomized clinical trial data with time-to-event outcomes Cancer Informatics, 2026 [[DOI]([https://doi.org/10.1177/11769351261491717)].
 
+- Bayesian generalized method of moments applied to pseudo-observations in survival analysis.  [[code](https://github.com/Oncostat/pseudo_gmm)]
 
+*Described in*:  Orsini L, Brard C, Lesaffre E, Yin G, Dejardin D, Le Teuff G. Bayesian generalized method of moments applied to pseudo-observations in survival analysis. Lifetime Data Anal. 2025 Oct;31(4):970-993.  [[DOI]([https://link.springer.com/article/10.1007/s10985-025-09670-1)].
 
 - Multimodal CustOmics: A Unified and Interpretable Multi-Task Deep Learning Framework for Multimodal Integrative Data Analysis in Oncology [[code](https://github.com/Oncostat/Multimodal-CustOmics)]
 
