@@ -40,11 +40,31 @@ Oncostat is a research team of the Centre for Epidemiology and Population Health
 
 -   R interface for NIH's joinpoint regression software ([link](https://surveillance.cancer.gov/joinpoint/callable/)) to build tables and reports, package `nih.joinpoint` [![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/nih.joinpoint)](https://cran.r-project.org/package=crosstable) [[code](https://github.com/Oncostat/nih.joinpoint)]
 
-### R code
+### R code or Python code: 
+ - Machine learning models for individualized treatment benefit on time-to-event outcomes in randomized trials. [[code](https://github.com/Oncostat/TBSurv-ML)]
+
+ *Described in*:  Roblin E, Cournède PH, Michiels S. Evaluation of machine-learning models to measure individualized treatment effects from randomized clinical trial data with time-to-event outcomes Cancer Informatics, 2026 [[DOI]([https://doi.org/10.1177/11769351261491717)].
+
+
+
+- Multimodal CustOmics: A Unified and Interpretable Multi-Task Deep Learning Framework for Multimodal Integrative Data Analysis in Oncology [[code](https://github.com/Oncostat/Multimodal-CustOmics)]
+
+ *Described in*:  Benkirane H, Vakalopoulou M, Planchard D, Adam J, Olaussen K, Michiels S, Cournède PH. Multimodal CustOmics: A unified and interpretable multi-task deep learning framework for multimodal integrative data analysis in oncology. PLoS Comput Biol. 2025 Jun 17;21(6):e1013012.
+[[DOI]([https://doi.org/10.1371/journal.pcbi.1010921)].
+ 
+-   CustOmics: A versatile deep-learning based strategy for multi-omics integration [[code](https://github.com/Oncostat/CustOmics)]
+
+https://doi.org/10.1371/journal.pcbi.1013012
+
+    *Described in*: Benkirane H, Pradat Y, Michiels S, Cournède P-H (2023) CustOmics: A versatile deep-learning based strategy for multi-omics integration. PLoS Comput Biol 19(3): e1010921. [[DOI](https://doi.org/10.1371/journal.pcbi.1010921)].
 
 -  Favouring the hierarchy constraint when penalising (many) biomarker by treatment interactions in a Cox regression model [[code](https://github.com/ShaimaBelhechmi/Adaptive-lasso-for-favoring-the-hierarchical-constraint-/tree/main)].
 
     *Described in*: Belhechmi S, Le Teuff G, De Bin R, Rotolo F, Michiels S. Favoring the hierarchical constraint in penalized survival models for randomized trials in precision medicine. BMC Bioinformatics. 2023 Mar 16;24(1):96. doi: .  [[DOI](https://doi.org/10.1186/s12859-023-05162-x)]
+
+-   Hyper-AdaC: Adaptive clustering-based hypergraph representation of whole slide images for survival analysis [[code](https://proceedings.mlr.press/v193/benkirane22a.html)]
+
+    *Described in*: Benkirane, H., Vakalopoulou, M., Christodoulidis, S., Garberis, I., Michiels, S., Cournède, P. (2022) Hyper-AdaC: Adaptive clustering-based hypergraph representation of whole slide images for survival analysis. Proceedings of Machine Learning Research 193:405-418 [[link](https://proceedings.mlr.press/v193/benkirane22a.html)].
 
 -   Survival infinite sparse graphical independent component analysis (Variational Inference) [[code](https://github.com/Oncostat/SisgICA)].
 
@@ -82,15 +102,7 @@ Oncostat is a research team of the Centre for Epidemiology and Population Health
 
     *Described in*: Meddis A, Latouche A, Zhou B, Michiels S, Fine J. Meta-analysis of clinical trials with competing time-to-event endpoints. Biom J. 2020 May;62(3):712-723. [[DOI](https://doi.org/10.1002/bimj.201900103)].
 
-### Python code
 
--   CustOmics: A versatile deep-learning based strategy for multi-omics integration [[code](https://github.com/Oncostat/CustOmics)]
-
-    *Described in*: Benkirane H, Pradat Y, Michiels S, Cournède P-H (2023) CustOmics: A versatile deep-learning based strategy for multi-omics integration. PLoS Comput Biol 19(3): e1010921. [[DOI](https://doi.org/10.1371/journal.pcbi.1010921)].
-
--   Hyper-AdaC: Adaptive clustering-based hypergraph representation of whole slide images for survival analysis [[code](https://proceedings.mlr.press/v193/benkirane22a.html)]
-
-    *Described in*: Benkirane, H., Vakalopoulou, M., Christodoulidis, S., Garberis, I., Michiels, S., Cournède, P. (2022) Hyper-AdaC: Adaptive clustering-based hypergraph representation of whole slide images for survival analysis. Proceedings of Machine Learning Research 193:405-418 [[link](https://proceedings.mlr.press/v193/benkirane22a.html)].
 
 ### SAS macros
 
