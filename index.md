@@ -114,7 +114,6 @@ Oncostat is a research team of the Centre for Epidemiology and Population Health
 
 -   Prognostic model for triple-negative breast cancer patients treated with anthracycline-based chemotherapy based on clinicopathological factors and tumour infiltrating lymphocytes [[code](https://github.com/Oncostat/PrognosTILs)]
 
-    *Described in*: Loi S, Drubay D, Adams S, Pruneri G, Francis PA, Lacroix-Triki M, Joensuu H, Dieci MV, Badve S, Demaria S, Gray R, Munzone E, Lemonnier J, Sotiriou C, Piccart MJ, Kellokumpu-Lehtinen PL, Vingiani A, Gray K, Andre F, Denkert C, Salgado R, Michiels S.Tumor-Infiltrating Lymphocytes and Prognosis: A Pooled Individual Patient Analysis of Early-Stage Triple-Negative Breast Cancers. J Clin Oncol. 2019 Mar 1;37(7):559-569. [[DOI](https://doi.org/10.1200/JCO.18.01010)].
 
 ### Others
 
@@ -128,7 +127,7 @@ Oncostat is a research team of the Centre for Epidemiology and Population Health
 
 ## Under development
 
--   
+ 
 
 
 <!-- Google tag (gtag.js) -->
